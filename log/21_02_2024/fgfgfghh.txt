@@ -1,0 +1,16 @@
+[03:14:01 PM]  Login : [Vàng] : 3.000 : [Ngọc] : 3.000
+[03:22:46 PM]  Logout : [Vàng] : 3.000 : [Ngọc] : 3.000
+[03:22:48 PM]  Login : [Vàng] : 3.000 : [Ngọc] : 3.000
+[03:27:11 PM]  giao dịch với testgame nhận 11 vàng
+[03:33:45 PM]  Login : [Vàng] : 3.011 : [Ngọc] : 1.500
+[03:35:40 PM]  Login : [Vàng] : 3.011 : [Ngọc] : 1.500
+[03:43:31 PM]  Logout : [Vàng] : 3.011 : [Ngọc] : 1.001.500
+[03:43:45 PM]  Login : [Vàng] : 3.011 : [Ngọc] : 1.001.500
+[03:47:52 PM]  Nhận giftcode tinhtu : 0 vàng
+[03:47:52 PM]  Nhận giftcode tinhtu : 0 ngọc
+[03:54:18 PM]  Logout : [Vàng] : 3.011 : [Ngọc] : 1.001.500
+[03:54:29 PM]  Login : [Vàng] : 3.011 : [Ngọc] : 1.001.500
+[04:03:29 PM]  Logout : [Vàng] : 3.011 : [Ngọc] : 1.001.500
+[04:11:49 PM]  Login : [Vàng] : 3.011 : [Ngọc] : 1.001.500
+[04:32:53 PM]  Login : [Vàng] : 3.011 : [Ngọc] : 1.001.300
+[04:37:48 PM]  Login : [Vàng] : 3.011 : [Ngọc] : 1.001.300
